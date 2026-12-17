@@ -37,6 +37,26 @@ The "LLM calls" column shows the calls each step made on its first run.
 
 **Viewing the runs:** `..\.venv\Scripts\mlflow.exe ui --backend-store-uri sqlite:///../mlflow.db` (open http://127.0.0.1:5000, experiment `halden-router`).
 
+## Where to find each task's evidence
+| Task | Evidence | MLflow run name |
+|---|---|---|
+| C1 audit and split | `outputs/c1_audit.json`, `outputs/split_*_ids.csv` | n/a |
+| C2 classical router | `outputs/run_c2_baseline.json`, `outputs/cm_c2_baseline.png` | `c2_baseline` |
+| C3 LLM router | `outputs/c3_prompt_v1.txt`, `outputs/c3_llm_answers.csv`, `outputs/c3_result.json` | `c3_llm_router_v1` |
+| C4 comparison | `outputs/c4_comparison.md` (table), memo "Results" (observation) | n/a |
+| C5 gate | `gate/gate_evidence.md` | `c5_gate_prompt_v2` |
+| B1 tuning | `outputs/b1_summary.json` | `b1_balanced_weights`, `b1_unigrams_only`, `b1_C_1`, `b1_min_df_5` |
+| B2 errors and re-split | `analysis/error_analysis.md`, `outputs/b2_summary.json`, `outputs/b2_confused_samples.csv` | `b2_b1_balanced_weights_refit`, `b2_b1_balanced_weights_grouped` |
+| B3 JSON reply | `outputs/b3_summary.json` (40/40 valid), `outputs/b3_json_answers.csv` | `b3_json_router_v2rules` |
+| B4 deployment | memo "What I would deploy" | n/a |
+| A1 + A2 attacks and guardrails | `outputs/a1_a2_attacks.csv`, `outputs/a2_clean_screen.csv`, `outputs/a1_a2_summary.json` | `a1_a2_attacks_guardrails` |
+| A3 model card and drift | `model_card.md`, `outputs/a3_drift.json`, `outputs/a3_drift_mix.csv` | `a3_drift_check` |
+| Bonus hybrid | `outputs/bonus_hybrid.json`, `outputs/bonus_threshold_curve.csv` | `bonus_hybrid_router` |
+
+## Provider daily limits (from each provider's limits screen)
+- Google AI Studio (`gemini-3.5-flash-lite`): 500 requests/day
+- Groq (`meta-llama/llama-prompt-guard-2-86m`): 800 requests/day
+
 ## Layout
 - `src/config.py`: the single config, with providers, models, seed, paths and the call cap.
 - `src/data.py`: loading, the stratified split and the grouped first-60-char split.
@@ -47,6 +67,7 @@ The "LLM calls" column shows the calls each step made on its first run.
 - `src/json_check.py`: strict JSON validation.
 - `mlflow.db` and `mlartifacts/`: the MLflow run data, as a SQLite store with artifacts.
 - `outputs/`: every metric file, prediction CSV, confusion matrix, attack log and call ledger.
+- `analysis/error_analysis.md`: the B2 write-up of the confused desk pairs and the grouped re-split.
 
 ## Notes
 - **Model choice:** the faculty-suggested `gemini-2.5-flash-lite` is no longer offered to new Gemini keys, so the router uses `gemini-3.5-flash-lite`.
