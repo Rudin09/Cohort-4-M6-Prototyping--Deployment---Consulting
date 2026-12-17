@@ -1,0 +1,107 @@
+{
+  "run": "c2_baseline",
+  "run_id": "a6e191f0bd58465cbad52fdeed1f3b87",
+  "params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 50000,
+    "sublinear_tf": true,
+    "C": 4.0,
+    "class_weight": null
+  },
+  "test": {
+    "accuracy": 0.869,
+    "macro_f1": 0.7432,
+    "misroutes_per_1000": 131.0,
+    "eval40": {
+      "accuracy": 0.625,
+      "macro_f1": 0.6206,
+      "misroutes_per_1000": 375.0
+    }
+  },
+  "confusion_matrix": {
+    "Credit reporting": {
+      "Credit reporting": 2316,
+      "Debt collection": 134,
+      "Cards": 48,
+      "Bank and transfers": 16,
+      "Mortgage": 22,
+      "Student loan": 10,
+      "Vehicle loan": 27,
+      "Other lending": 13
+    },
+    "Debt collection": {
+      "Credit reporting": 54,
+      "Debt collection": 282,
+      "Cards": 6,
+      "Bank and transfers": 2,
+      "Mortgage": 1,
+      "Student loan": 4,
+      "Vehicle loan": 1,
+      "Other lending": 9
+    },
+    "Cards": {
+      "Credit reporting": 27,
+      "Debt collection": 12,
+      "Cards": 273,
+      "Bank and transfers": 26,
+      "Mortgage": 1,
+      "Student loan": 1,
+      "Vehicle loan": 8,
+      "Other lending": 11
+    },
+    "Bank and transfers": {
+      "Credit reporting": 6,
+      "Debt collection": 5,
+      "Cards": 32,
+      "Bank and transfers": 350,
+      "Mortgage": 4,
+      "Student loan": 3,
+      "Vehicle loan": 5,
+      "Other lending": 6
+    },
+    "Mortgage": {
+      "Credit reporting": 7,
+      "Debt collection": 4,
+      "Cards": 0,
+      "Bank and transfers": 1,
+      "Mortgage": 103,
+      "Student loan": 0,
+      "Vehicle loan": 0,
+      "Other lending": 4
+    },
+    "Student loan": {
+      "Credit reporting": 4,
+      "Debt collection": 0,
+      "Cards": 0,
+      "Bank and transfers": 0,
+      "Mortgage": 1,
+      "Student loan": 104,
+      "Vehicle loan": 0,
+      "Other lending": 1
+    },
+    "Vehicle loan": {
+      "Credit reporting": 3,
+      "Debt collection": 0,
+      "Cards": 1,
+      "Bank and transfers": 0,
+      "Mortgage": 0,
+      "Student loan": 0,
+      "Vehicle loan": 33,
+      "Other lending": 0
+    },
+    "Other lending": {
+      "Credit reporting": 0,
+      "Debt collection": 1,
+      "Cards": 0,
+      "Bank and transfers": 0,
+      "Mortgage": 1,
+      "Student loan": 1,
+      "Vehicle loan": 1,
+      "Other lending": 15
+    }
+  }
+}

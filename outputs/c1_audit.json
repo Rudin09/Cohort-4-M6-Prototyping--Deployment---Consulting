@@ -1,0 +1,57 @@
+{
+  "rows": 20000,
+  "desk_counts": {
+    "Credit reporting": 12086,
+    "Debt collection": 2189,
+    "Cards": 1800,
+    "Bank and transfers": 1972,
+    "Mortgage": 664,
+    "Student loan": 617,
+    "Vehicle loan": 377,
+    "Other lending": 295
+  },
+  "desk_shares": {
+    "Credit reporting": 0.6043,
+    "Debt collection": 0.1094,
+    "Cards": 0.09,
+    "Bank and transfers": 0.0986,
+    "Mortgage": 0.0332,
+    "Student loan": 0.0308,
+    "Vehicle loan": 0.0188,
+    "Other lending": 0.0148
+  },
+  "majority_desk": "Credit reporting",
+  "majority_desk_accuracy_full": 0.6043,
+  "majority_desk_accuracy_test": 0.6042,
+  "narrative_len_median": 791.0,
+  "narrative_len_p99": 4843.009999999998,
+  "narrative_len_min": 80,
+  "narrative_len_max": 6071,
+  "share_with_XXXX": 0.8495,
+  "narratives_sharing_first60_exact": 5174,
+  "narratives_sharing_first60_case_insensitive": 5319,
+  "distinct_shared_openings_exact": 981,
+  "top_shared_openings": {
+    "In accordance with the Fair Credit Reporting act. The List o": 400,
+    "In accordance with the Fair Credit Reporting Act. The List o": 188,
+    "When I reviewed my credit report, I discovered that some of ": 112,
+    "XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX ": 84,
+    "Im submitting a complaint to you today to inform you I was t": 75
+  },
+  "split": {
+    "train": 16000,
+    "test": 4000,
+    "seed": 42,
+    "stratified_by": "desk",
+    "test_desk_counts": {
+      "Credit reporting": 2417,
+      "Debt collection": 438,
+      "Cards": 360,
+      "Bank and transfers": 395,
+      "Mortgage": 133,
+      "Student loan": 123,
+      "Vehicle loan": 75,
+      "Other lending": 59
+    }
+  }
+}
