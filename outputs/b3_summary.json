@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "accuracy": 0.875,
+    "macro_f1": 0.8742,
+    "misroutes_per_1000": 125.0,
+    "valid": 40,
+    "invalid": 0,
+    "fenced": 0,
+    "needs_human_true": 23,
+    "calls_this_run": 41
+  },
+  "status_counts": {
+    "valid": 40
+  },
+  "total_calls_used": 86
+}

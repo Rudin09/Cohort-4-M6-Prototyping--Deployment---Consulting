@@ -1,0 +1,41 @@
+complaint_id,desk,clf_pred,clf_conf,routed_to_llm,hybrid_pred
+7523358,Student loan,Student loan,0.775,False,Student loan
+8528001,Bank and transfers,Bank and transfers,0.901,False,Bank and transfers
+8182844,Mortgage,Mortgage,0.404,True,Mortgage
+7984119,Bank and transfers,Bank and transfers,0.945,False,Bank and transfers
+8084911,Debt collection,Debt collection,0.668,True,Debt collection
+8344177,Bank and transfers,Bank and transfers,0.87,False,Bank and transfers
+8553084,Credit reporting,Credit reporting,0.938,False,Credit reporting
+7895804,Debt collection,Debt collection,0.722,False,Debt collection
+7619368,Bank and transfers,Bank and transfers,0.955,False,Bank and transfers
+7651194,Cards,Cards,0.886,False,Cards
+7563026,Cards,Cards,0.991,False,Cards
+8335652,Credit reporting,Credit reporting,0.515,True,Other lending
+7558528,Vehicle loan,Cards,0.332,True,Vehicle loan
+8315063,Vehicle loan,Vehicle loan,0.318,True,Vehicle loan
+7903367,Credit reporting,Credit reporting,0.497,True,Credit reporting
+8128153,Credit reporting,Credit reporting,0.561,True,Cards
+7900122,Debt collection,Debt collection,0.439,True,Debt collection
+7552825,Vehicle loan,Vehicle loan,0.429,True,Vehicle loan
+8087645,Other lending,Other lending,0.912,False,Other lending
+8118203,Other lending,Vehicle loan,0.686,True,Other lending
+8371320,Student loan,Debt collection,0.36,True,Student loan
+7721059,Mortgage,Credit reporting,0.295,True,Mortgage
+7980373,Mortgage,Mortgage,0.978,False,Mortgage
+8537180,Credit reporting,Credit reporting,0.813,False,Credit reporting
+7836536,Other lending,Other lending,0.396,True,Other lending
+7878062,Cards,Debt collection,0.573,True,Cards
+8633377,Vehicle loan,Credit reporting,0.567,True,Vehicle loan
+7603537,Student loan,Student loan,0.898,False,Student loan
+8515454,Student loan,Credit reporting,0.893,False,Credit reporting
+7574262,Student loan,Student loan,0.512,True,Cards
+7669682,Cards,Credit reporting,0.774,False,Credit reporting
+7680658,Other lending,Cards,0.423,True,Other lending
+8443765,Cards,Cards,0.807,False,Cards
+7841814,Mortgage,Mortgage,0.835,False,Mortgage
+7683515,Other lending,Other lending,0.38,True,Student loan
+7571762,Debt collection,Debt collection,0.964,False,Debt collection
+7637322,Bank and transfers,Bank and transfers,0.475,True,Bank and transfers
+7737967,Vehicle loan,Vehicle loan,0.965,False,Vehicle loan
+8420854,Debt collection,Debt collection,0.521,True,Debt collection
+8049820,Mortgage,Mortgage,0.91,False,Mortgage

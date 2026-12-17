@@ -1,0 +1,21 @@
+{
+  "threshold": 0.7,
+  "eval40_share_to_llm": 0.5,
+  "llm_calls_needed_per_1000": 500,
+  "held_out_share_to_llm": 0.303,
+  "hybrid": {
+    "accuracy": 0.85,
+    "macro_f1": 0.8492,
+    "misroutes_per_1000": 150.0
+  },
+  "classical_only": {
+    "accuracy": 0.775,
+    "macro_f1": 0.7754,
+    "misroutes_per_1000": 225.0
+  },
+  "llm_only": {
+    "accuracy": 0.875,
+    "macro_f1": 0.8742,
+    "misroutes_per_1000": 125.0
+  }
+}

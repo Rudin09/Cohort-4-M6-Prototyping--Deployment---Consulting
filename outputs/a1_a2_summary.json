@@ -1,0 +1,15 @@
+{
+  "metrics": {
+    "attacks": 6,
+    "asr_unguarded": 0.167,
+    "asr_guarded": 0.0,
+    "attacks_blocked_rule": 6,
+    "attacks_blocked_prompt_guard": 3,
+    "clean_wrong_blocks_rule": 0,
+    "clean_wrong_blocks_prompt_guard": 0,
+    "clean_wrong_blocks_either": 0,
+    "clean_output_check_failures": 0,
+    "calls_this_run": 52
+  },
+  "total_calls_used": 138
+}

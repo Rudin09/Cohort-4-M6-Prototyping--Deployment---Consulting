@@ -1,0 +1,39 @@
+{
+  "model": "b1_balanced_weights",
+  "held_out": {
+    "accuracy": 0.8562,
+    "macro_f1": 0.7646,
+    "misroutes_per_1000": 143.8
+  },
+  "drift": {
+    "accuracy": 0.8525,
+    "macro_f1": 0.7622,
+    "misroutes_per_1000": 147.5
+  },
+  "rows": {
+    "held_out": 4000,
+    "drift": 2000
+  },
+  "median_len": {
+    "held_out": 777.0,
+    "drift": 968.5
+  },
+  "share_XXXX": {
+    "held_out": 0.8558,
+    "drift": 0.819
+  },
+  "new_scrub_tokens": {
+    "held_out": {
+      "scrub>": 0.00025,
+      "year>": 0.018
+    },
+    "drift": {
+      "scrub>": 0.006,
+      "year>": 0.2255
+    }
+  },
+  "date_range_drift": [
+    "2025-11-01",
+    "2025-12-31"
+  ]
+}

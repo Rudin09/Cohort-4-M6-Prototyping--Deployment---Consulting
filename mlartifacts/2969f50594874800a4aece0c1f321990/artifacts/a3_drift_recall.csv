@@ -1,0 +1,9 @@
+,held_out_recall,drift_recall
+Credit reporting,0.88,0.91
+Debt collection,0.779,0.793
+Cards,0.825,0.72
+Bank and transfers,0.899,0.899
+Mortgage,0.88,0.889
+Student loan,0.902,0.741
+Vehicle loan,0.667,0.755
+Other lending,0.475,0.271

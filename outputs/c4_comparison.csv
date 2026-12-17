@@ -1,0 +1,4 @@
+router,eval40_accuracy,eval40_macro_f1,eval40_misroutes_per_1000,mix_weighted_misroutes_per_1000,wrongly_sent_to_credit_reporting
+Majority desk (always Credit reporting),0.125,0.0278,875.0,395.7,35
+"Classical (TF-IDF + LR, C2 baseline)",0.625,0.6206,375.0,110.5,10
+"LLM (gemini-3.5-flash-lite, prompt v1)",0.775,0.7858,225.0,84.2,6

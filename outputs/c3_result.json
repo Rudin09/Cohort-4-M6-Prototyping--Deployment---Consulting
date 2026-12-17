@@ -1,0 +1,11 @@
+{
+  "run_id": "db47bd3a9db54cf39d50abba32ca55d6",
+  "metrics": {
+    "accuracy": 0.775,
+    "macro_f1": 0.7858,
+    "misroutes_per_1000": 225.0,
+    "unparseable": 0,
+    "calls_this_run": 40
+  },
+  "total_calls_used": 43
+}

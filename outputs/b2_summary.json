@@ -1,0 +1,24 @@
+{
+  "winner": "b1_balanced_weights",
+  "top_pairs": {
+    "Credit reporting <-> Debt collection": 198,
+    "Cards <-> Credit reporting": 94,
+    "Bank and transfers <-> Cards": 63
+  },
+  "stratified": {
+    "accuracy": 0.8562,
+    "macro_f1": 0.7646,
+    "misroutes_per_1000": 143.8
+  },
+  "grouped": {
+    "accuracy": 0.8767,
+    "macro_f1": 0.7623,
+    "misroutes_per_1000": 123.3
+  },
+  "grouped_sizes": {
+    "train": 15613,
+    "test": 4387
+  },
+  "grouped_openings_shared_across_split": 0,
+  "stratified_test_rows_whose_opening_is_in_train": 940
+}
